@@ -90,7 +90,7 @@ class BuilderTest < Minitest::Test
   end
 
   def test_root_files_copied_to_dist
-    %w[AGENTS.md LICENSE].each do |f|
+    %w[AGENTS.md CLAUDE.md LICENSE].each do |f|
       assert File.exist?(File.join(DIST, f)), "expected #{f} in dist root"
     end
   end

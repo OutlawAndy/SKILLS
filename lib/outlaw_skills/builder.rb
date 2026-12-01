@@ -49,7 +49,7 @@ module OutlawSkills
     def plugins
       @plugins ||= [
         PluginSource.new(name: Manifest::NAME, src_dir: src_root,
-                         dist_dir: File.join(dist_root, Manifest::NAME), root_files: %w[AGENTS.md LICENSE]),
+                         dist_dir: File.join(dist_root, Manifest::NAME), root_files: %w[AGENTS.md CLAUDE.md LICENSE]),
         *Dir.glob(File.join(src_root, "plugins", "*")).select { |p| File.directory?(p) }.sort.map do |path|
           name = File.basename(path)
           PluginSource.new(name: name, src_dir: path, dist_dir: File.join(dist_root, name), root_files: %w[LICENSE])
