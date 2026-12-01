@@ -15,7 +15,7 @@ module OutlawSkills
     #   hooks/hooks.json + scripts   plugin-native hooks. Claude-format; Claude-effective.
     #                                Copilot reads the same tree but its plugin
     #                                preToolUse support differs (see plan RK2).
-    #   AGENTS.md, LICENSE           copied verbatim from repo root (per plugin)
+    #   AGENTS.md, CLAUDE.md, LICENSE copied verbatim from repo root (per plugin)
     #
     # No per-tool conversion is performed — one tree, copied verbatim.
     class Plugin
